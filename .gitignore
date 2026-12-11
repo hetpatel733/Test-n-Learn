@@ -13,6 +13,7 @@ env/
 .env.*
 !.env.example
 !.env.*.example
+.vscode
 
 # Local databases
 *.sqlite3
